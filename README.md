@@ -50,6 +50,7 @@ Pull requests are welcome. See [Contributing](CONTRIBUTING.md) for hints.
 
 ### Automation
 
+* [Android Phone Bridge](https://github.com/hsd221/android-phone-bridge) - Self-hosted MCP bridge exposing Android 11+ screen context and UI actions to external AI agents over outbound WebSocket, with optional Shizuku support for non-root actions `Apache-2.0`
 * [PhoneProfilesPlus](https://github.com/henrichg/PhoneProfilesPlus) - Allows automatic or one-click configuration of your device for specific life situations `Apache-2.0`
 
 ### Communication
